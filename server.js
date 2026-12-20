@@ -32,6 +32,12 @@ const inventoryRoute = require("./routes/inventoryRoute")
   saveUninitialized: true,
   name: 'sessionId',
 }))
+// Express Messages Middleware
+app.use(require('connect-flash')())
+app.use(function(req, res, next){
+  res.locals.messages = require('express-messages')(req, res)
+  next()
+})
 app.set("view engine", "ejs")
 app.use(expressLayouts)
 app.set("layout", "./layouts/layout") // not at views root
