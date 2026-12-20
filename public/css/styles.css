@@ -393,3 +393,82 @@ button:focus {
     margin-top: 3.5rem;
   }
 }
+/* =========================
+   Account Login Page
+========================= */
+
+.login-container {
+  width: 90%;
+  max-width: 500px;
+  margin: 30px auto;
+  padding: 30px;
+  background-color: #30465a;
+  color: #ffffff;
+  border-radius: 10px;
+  box-sizing: border-box;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.login-form label {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.login-form input {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  border: 1px solid #cccccc;
+  border-radius: 5px;
+  box-sizing: border-box;
+}
+
+.login-form input:focus {
+  outline: 3px solid #87ceeb;
+}
+
+.login-form button {
+  background-color: #ffffff;
+  color: #30465a;
+  font-size: 16px;
+  font-weight: bold;
+  padding: 12px 30px;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  align-self: center;
+  margin-top: 10px;
+}
+
+.login-form button:hover {
+  background-color: #add8e6;
+}
+
+.signup-link {
+  text-align: center;
+  font-size: 17px;
+  margin-top: 25px;
+}
+
+.signup-link a {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+.signup-link a:hover {
+  color: #add8e6;
+}
+
+/* Mobile responsive styling */
+@media screen and (max-width: 600px) {
+  .login-container {
+    width: 95%;
+    padding: 20px;
+  }
+}
